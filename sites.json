@@ -1,0 +1,9 @@
+[
+ {"company":"Lockheed Martin","sector":"Defense","url":"https://lockheedmartin.eightfold.ai/careers","scope":"Unfiltered page","approved":false},
+ {"company":"RTX","sector":"Defense","url":"https://globalhr.wd5.myworkdayjobs.com/en-GB/rec_rtx_ext_gateway","scope":"Unfiltered page","approved":false},
+ {"company":"Boeing","sector":"Aerospace","url":"https://jobs.boeing.com/search-jobs?acm=ALL&alrpm=ALL","scope":"Unfiltered page","approved":false},
+ {"company":"GE Aerospace","sector":"Aerospace","url":"https://careers.geaerospace.com/global/en/search-results?s=1","scope":"Page-specific search","approved":false},
+ {"company":"Siemens","sector":"Industrial Manufacturing","url":"https://jobs.siemens.com/en_US/externaljobs/SearchJobs","scope":"Unfiltered page","approved":false},
+ {"company":"Schneider Electric","sector":"Energy","url":"https://careers.se.com/jobs","scope":"Unfiltered page","approved":false},
+ {"company":"Honeywell","sector":"Industrial Manufacturing","url":"https://careers.honeywell.com/en/sites/Honeywell-Career-Site/jobs","scope":"Unfiltered page","approved":false}
+]
